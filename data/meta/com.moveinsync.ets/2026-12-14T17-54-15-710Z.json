@@ -1,0 +1,21 @@
+{
+  "runId": "2026-12-14T17-54-15-710Z",
+  "collectedAt": "2026-12-14T17:54:15.710Z",
+  "title": "MoveInSync",
+  "score": 4.636735,
+  "scoreText": "4.6",
+  "ratings": 116902,
+  "reviews": 23927,
+  "histogram": {
+    "1": 7610,
+    "2": 871,
+    "3": 1213,
+    "4": 6976,
+    "5": 100226
+  },
+  "installs": "1,000,000+",
+  "version": "12.24.0",
+  "updated": "2026-12-10T11:19:08.000Z",
+  "recentChanges": null,
+  "androidVersion": "8.0"
+}

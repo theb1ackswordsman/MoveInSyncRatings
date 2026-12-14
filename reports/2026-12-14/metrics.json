@@ -1,0 +1,760 @@
+{
+  "app": "com.moveinsync.ets",
+  "asOf": "2026-12-13",
+  "runDate": "2026-12-14",
+  "generatedAt": "2026-12-14T17:54:22.177Z",
+  "labelProvider": "jev",
+  "labelModel": "typesafe/jev-1.13-20260917",
+  "taxonomyVersion": "ef37ad8ac4",
+  "store": {
+    "collectedAt": "2026-12-14T17:54:15.710Z",
+    "score": 4.636735,
+    "ratings": 116902,
+    "reviews": 23927,
+    "histogram": {
+      "1": 7610,
+      "2": 871,
+      "3": 1213,
+      "4": 6976,
+      "5": 100226
+    },
+    "version": "12.24.0",
+    "updated": "2026-12-10T11:19:08.000Z"
+  },
+  "windows": {
+    "d7": {
+      "n": 35,
+      "mean": 3.37,
+      "oneStarN": 12,
+      "oneStarPct": 34.3,
+      "lowN": 13,
+      "lowRepliedN": 0,
+      "lowRepliedPct": 0
+    },
+    "d30": {
+      "n": 140,
+      "mean": 3.81,
+      "oneStarN": 34,
+      "oneStarPct": 24.3,
+      "lowN": 39,
+      "lowRepliedN": 0,
+      "lowRepliedPct": 0
+    },
+    "prev30": {
+      "n": 190,
+      "mean": 3.78,
+      "oneStarN": 47,
+      "oneStarPct": 24.7,
+      "lowN": 55,
+      "lowRepliedN": 3,
+      "lowRepliedPct": 5.5
+    },
+    "d90": {
+      "n": 581,
+      "mean": 3.79,
+      "oneStarN": 148,
+      "oneStarPct": 25.5,
+      "lowN": 168,
+      "lowRepliedN": 3,
+      "lowRepliedPct": 1.8
+    },
+    "d365": {
+      "n": 2712,
+      "mean": 3.85,
+      "oneStarN": 645,
+      "oneStarPct": 23.8,
+      "lowN": 726,
+      "lowRepliedN": 10,
+      "lowRepliedPct": 1.4
+    }
+  },
+  "weekly": [
+    {
+      "weekEnding": "2026-06-21",
+      "n": 66,
+      "oneStarN": 19,
+      "oneStarPct": 28.8
+    },
+    {
+      "weekEnding": "2026-06-28",
+      "n": 61,
+      "oneStarN": 21,
+      "oneStarPct": 34.4
+    },
+    {
+      "weekEnding": "2026-07-05",
+      "n": 76,
+      "oneStarN": 25,
+      "oneStarPct": 32.9
+    },
+    {
+      "weekEnding": "2026-07-12",
+      "n": 76,
+      "oneStarN": 15,
+      "oneStarPct": 19.7
+    },
+    {
+      "weekEnding": "2026-07-19",
+      "n": 55,
+      "oneStarN": 10,
+      "oneStarPct": 18.2
+    },
+    {
+      "weekEnding": "2026-07-26",
+      "n": 49,
+      "oneStarN": 7,
+      "oneStarPct": 14.3
+    },
+    {
+      "weekEnding": "2026-08-02",
+      "n": 57,
+      "oneStarN": 11,
+      "oneStarPct": 19.3
+    },
+    {
+      "weekEnding": "2026-08-09",
+      "n": 61,
+      "oneStarN": 19,
+      "oneStarPct": 31.1
+    },
+    {
+      "weekEnding": "2026-08-16",
+      "n": 55,
+      "oneStarN": 17,
+      "oneStarPct": 30.9
+    },
+    {
+      "weekEnding": "2026-08-23",
+      "n": 59,
+      "oneStarN": 15,
+      "oneStarPct": 25.4
+    },
+    {
+      "weekEnding": "2026-08-30",
+      "n": 52,
+      "oneStarN": 13,
+      "oneStarPct": 25
+    },
+    {
+      "weekEnding": "2026-09-06",
+      "n": 50,
+      "oneStarN": 13,
+      "oneStarPct": 26
+    },
+    {
+      "weekEnding": "2026-09-13",
+      "n": 51,
+      "oneStarN": 10,
+      "oneStarPct": 19.6
+    },
+    {
+      "weekEnding": "2026-09-20",
+      "n": 67,
+      "oneStarN": 15,
+      "oneStarPct": 22.4
+    },
+    {
+      "weekEnding": "2026-09-27",
+      "n": 55,
+      "oneStarN": 17,
+      "oneStarPct": 30.9
+    },
+    {
+      "weekEnding": "2026-10-04",
+      "n": 43,
+      "oneStarN": 13,
+      "oneStarPct": 30.2
+    },
+    {
+      "weekEnding": "2026-10-11",
+      "n": 63,
+      "oneStarN": 17,
+      "oneStarPct": 27
+    },
+    {
+      "weekEnding": "2026-10-18",
+      "n": 52,
+      "oneStarN": 13,
+      "oneStarPct": 25
+    },
+    {
+      "weekEnding": "2026-10-25",
+      "n": 43,
+      "oneStarN": 10,
+      "oneStarPct": 23.3
+    },
+    {
+      "weekEnding": "2026-11-01",
+      "n": 49,
+      "oneStarN": 10,
+      "oneStarPct": 20.4
+    },
+    {
+      "weekEnding": "2026-11-08",
+      "n": 51,
+      "oneStarN": 12,
+      "oneStarPct": 23.5
+    },
+    {
+      "weekEnding": "2026-11-15",
+      "n": 33,
+      "oneStarN": 10,
+      "oneStarPct": 30.3
+    },
+    {
+      "weekEnding": "2026-11-22",
+      "n": 37,
+      "oneStarN": 6,
+      "oneStarPct": 16.2
+    },
+    {
+      "weekEnding": "2026-11-29",
+      "n": 33,
+      "oneStarN": 3,
+      "oneStarPct": 9.1
+    },
+    {
+      "weekEnding": "2026-12-06",
+      "n": 26,
+      "oneStarN": 11,
+      "oneStarPct": 42.3
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "n": 35,
+      "oneStarN": 12,
+      "oneStarPct": 34.3
+    }
+  ],
+  "low90": {
+    "n": 168,
+    "noSignalN": 28,
+    "withSignalN": 140,
+    "escalationFailureN": 12,
+    "employerPolicyN": 6,
+    "recentUpdateN": 11,
+    "safetyN": 10
+  },
+  "causeSplit90": {
+    "app": 100,
+    "ops": 32,
+    "employer_config": 1,
+    "unclear": 7
+  },
+  "issues": [
+    {
+      "issue": "app_crash_or_wont_open",
+      "label": "App crashes, won't open, or freezes",
+      "owner": "Engineering",
+      "stage": "Launch / stability",
+      "primaryN90": 30,
+      "mentionsN90": 32,
+      "shareOfLowWithSignalPct": 21.4,
+      "last30N": 5,
+      "last30Pct": 12.8,
+      "prior60N": 25,
+      "prior60Pct": 19.4,
+      "cause": "app",
+      "causeSharePct": 93.3,
+      "meanSeverity": 1.91,
+      "meanConfidence": 0.97,
+      "affectedVersions": "12.19.0 (10); 12.20.0 (5); 12.18.1 (4)",
+      "dateRange": "2026-09-15 to 2026-12-09",
+      "devices": "iphone (1); oneplus (1); pixel (1); vivo (1)",
+      "confidence": "high",
+      "priority": 29.6
+    },
+    {
+      "issue": "driver_vehicle_service",
+      "label": "Driver, vehicle or cab service (operations)",
+      "owner": "Transport Ops",
+      "stage": "On-ground service (ops)",
+      "primaryN90": 18,
+      "mentionsN90": 33,
+      "shareOfLowWithSignalPct": 12.9,
+      "last30N": 4,
+      "last30Pct": 10.3,
+      "prior60N": 14,
+      "prior60Pct": 10.9,
+      "cause": "ops",
+      "causeSharePct": 88.9,
+      "meanSeverity": 1.64,
+      "meanConfidence": 0.76,
+      "affectedVersions": "12.20.0 (9); 12.19.0 (5); 12.24.0 (3)",
+      "dateRange": "2026-09-15 to 2026-12-13",
+      "devices": "",
+      "confidence": "medium",
+      "priority": 20.9
+    },
+    {
+      "issue": "login_otp_session",
+      "label": "Login, OTP, or getting logged out",
+      "owner": "Engineering",
+      "stage": "Login / OTP",
+      "primaryN90": 12,
+      "mentionsN90": 17,
+      "shareOfLowWithSignalPct": 8.6,
+      "last30N": 4,
+      "last30Pct": 10.3,
+      "prior60N": 8,
+      "prior60Pct": 6.2,
+      "cause": "app",
+      "causeSharePct": 91.7,
+      "meanSeverity": 1.94,
+      "meanConfidence": 0.86,
+      "affectedVersions": "12.24.0 (3); 12.19.0 (3); 12.20.0 (2)",
+      "dateRange": "2026-09-24 to 2026-12-09",
+      "devices": "iphone (1)",
+      "confidence": "medium",
+      "priority": 14.1
+    },
+    {
+      "issue": "support_escalation",
+      "label": "Support unreachable or complaint ignored",
+      "owner": "Customer Implementation",
+      "stage": "Support / escalation",
+      "primaryN90": 10,
+      "mentionsN90": 22,
+      "shareOfLowWithSignalPct": 7.1,
+      "last30N": 3,
+      "last30Pct": 7.7,
+      "prior60N": 7,
+      "prior60Pct": 5.4,
+      "cause": "ops",
+      "causeSharePct": 60,
+      "meanSeverity": 1.59,
+      "meanConfidence": 0.77,
+      "affectedVersions": "12.19.0 (5); 12.20.0 (4); 12.22.0 (2)",
+      "dateRange": "2026-09-15 to 2026-12-08",
+      "devices": "",
+      "confidence": "medium",
+      "priority": 12.7
+    },
+    {
+      "issue": "tracking_eta",
+      "label": "Live tracking or ETA",
+      "owner": "Engineering",
+      "stage": "Live tracking / ETA",
+      "primaryN90": 14,
+      "mentionsN90": 20,
+      "shareOfLowWithSignalPct": 10,
+      "last30N": 7,
+      "last30Pct": 17.9,
+      "prior60N": 7,
+      "prior60Pct": 5.4,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1.45,
+      "meanConfidence": 0.86,
+      "affectedVersions": "12.19.0 (6); 12.22.0 (3); 12.24.0 (2)",
+      "dateRange": "2026-09-15 to 2026-12-07",
+      "devices": "",
+      "confidence": "medium",
+      "priority": 12.3
+    },
+    {
+      "issue": "ui_confusing",
+      "label": "Confusing design or recent UI change",
+      "owner": "Product",
+      "stage": "Usability / redesign",
+      "primaryN90": 13,
+      "mentionsN90": 21,
+      "shareOfLowWithSignalPct": 9.3,
+      "last30N": 2,
+      "last30Pct": 5.1,
+      "prior60N": 11,
+      "prior60Pct": 8.5,
+      "cause": "app",
+      "causeSharePct": 92.3,
+      "meanSeverity": 1.38,
+      "meanConfidence": 0.8,
+      "affectedVersions": "12.19.0 (7); 12.20.0 (5); 12.18.1 (3)",
+      "dateRange": "2026-09-15 to 2026-12-03",
+      "devices": "",
+      "confidence": "medium",
+      "priority": 11.7
+    },
+    {
+      "issue": "booking_schedule",
+      "label": "Booking or scheduling a ride",
+      "owner": "Product",
+      "stage": "Booking",
+      "primaryN90": 8,
+      "mentionsN90": 15,
+      "shareOfLowWithSignalPct": 5.7,
+      "last30N": 3,
+      "last30Pct": 7.7,
+      "prior60N": 5,
+      "prior60Pct": 3.9,
+      "cause": "app",
+      "causeSharePct": 87.5,
+      "meanSeverity": 2,
+      "meanConfidence": 0.78,
+      "affectedVersions": "12.20.0 (6); 12.19.0 (4); 12.24.0 (2)",
+      "dateRange": "2026-09-17 to 2026-12-02",
+      "devices": "",
+      "confidence": "low",
+      "priority": 11.5
+    },
+    {
+      "issue": "boarding_checkin",
+      "label": "Boarding, check-in, QR or no-show marking",
+      "owner": "Product",
+      "stage": "Boarding / check-in",
+      "primaryN90": 6,
+      "mentionsN90": 13,
+      "shareOfLowWithSignalPct": 4.3,
+      "last30N": 3,
+      "last30Pct": 7.7,
+      "prior60N": 3,
+      "prior60Pct": 2.3,
+      "cause": "app",
+      "causeSharePct": 83.3,
+      "meanSeverity": 1.77,
+      "meanConfidence": 0.64,
+      "affectedVersions": "12.23.0 (2); 12.20.0 (2); 12.24.0 (1)",
+      "dateRange": "2026-09-17 to 2026-12-10",
+      "devices": "",
+      "confidence": "low",
+      "priority": 8.4
+    },
+    {
+      "issue": "safety_incident",
+      "label": "Safety concern",
+      "owner": "Safety",
+      "stage": "Safety",
+      "primaryN90": 3,
+      "mentionsN90": 10,
+      "shareOfLowWithSignalPct": 2.1,
+      "last30N": 1,
+      "last30Pct": 2.6,
+      "prior60N": 2,
+      "prior60Pct": 1.6,
+      "cause": "ops",
+      "causeSharePct": 100,
+      "meanSeverity": 2.4,
+      "meanConfidence": 0.88,
+      "affectedVersions": "12.21.0 (2); 12.24.0 (1); 12.22.0 (1)",
+      "dateRange": "2026-09-15 to 2026-12-11",
+      "devices": "",
+      "confidence": "low",
+      "priority": 7.8
+    },
+    {
+      "issue": "other",
+      "label": "Other specific issue",
+      "owner": "Unassigned",
+      "stage": "Other",
+      "primaryN90": 10,
+      "mentionsN90": 10,
+      "shareOfLowWithSignalPct": 7.1,
+      "last30N": 3,
+      "last30Pct": 7.7,
+      "prior60N": 7,
+      "prior60Pct": 5.4,
+      "cause": "app",
+      "causeSharePct": 90,
+      "meanSeverity": 1.3,
+      "meanConfidence": 0.66,
+      "affectedVersions": "12.21.0 (3); 12.24.0 (2); 12.18.1 (2)",
+      "dateRange": "2026-09-19 to 2026-12-08",
+      "devices": "",
+      "confidence": "medium",
+      "priority": 6.5
+    },
+    {
+      "issue": "routing_pickup_time",
+      "label": "Routing, ride length, or pickup time",
+      "owner": "Product",
+      "stage": "Routing / pickup time",
+      "primaryN90": 5,
+      "mentionsN90": 12,
+      "shareOfLowWithSignalPct": 3.6,
+      "last30N": 0,
+      "last30Pct": 0,
+      "prior60N": 5,
+      "prior60Pct": 3.9,
+      "cause": "ops",
+      "causeSharePct": 80,
+      "meanSeverity": 1.5,
+      "meanConfidence": 0.99,
+      "affectedVersions": "12.19.0 (4); 12.24.0 (2); 12.20.0 (2)",
+      "dateRange": "2026-09-15 to 2026-12-13",
+      "devices": "",
+      "confidence": "low",
+      "priority": 6.4
+    },
+    {
+      "issue": "notifications",
+      "label": "Notifications",
+      "owner": "Product",
+      "stage": "Notifications",
+      "primaryN90": 4,
+      "mentionsN90": 12,
+      "shareOfLowWithSignalPct": 2.9,
+      "last30N": 0,
+      "last30Pct": 0,
+      "prior60N": 4,
+      "prior60Pct": 3.1,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1.5,
+      "meanConfidence": 0.98,
+      "affectedVersions": "12.18.1 (3); 12.21.0 (2); 12.19.0 (2)",
+      "dateRange": "2026-09-16 to 2026-12-03",
+      "devices": "",
+      "confidence": "low",
+      "priority": 6
+    },
+    {
+      "issue": "performance_slow",
+      "label": "Slow, laggy, battery or data drain",
+      "owner": "Engineering",
+      "stage": "Performance",
+      "primaryN90": 4,
+      "mentionsN90": 4,
+      "shareOfLowWithSignalPct": 2.9,
+      "last30N": 1,
+      "last30Pct": 2.6,
+      "prior60N": 3,
+      "prior60Pct": 2.3,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1,
+      "meanConfidence": 0.9,
+      "affectedVersions": "12.24.0 (1); 12.20.0 (1); 12.18.1 (1)",
+      "dateRange": "2026-09-15 to 2026-12-02",
+      "devices": "",
+      "confidence": "low",
+      "priority": 2
+    },
+    {
+      "issue": "profile_settings",
+      "label": "Profile, address or settings",
+      "owner": "Product",
+      "stage": "Profile / settings",
+      "primaryN90": 1,
+      "mentionsN90": 1,
+      "shareOfLowWithSignalPct": 0.7,
+      "last30N": 1,
+      "last30Pct": 2.6,
+      "prior60N": 0,
+      "prior60Pct": 0,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1,
+      "meanConfidence": 1,
+      "affectedVersions": "12.24.0 (1)",
+      "dateRange": "2026-12-11 to 2026-12-11",
+      "devices": "",
+      "confidence": "low",
+      "priority": 0.5
+    }
+  ],
+  "versionFlags": [
+    {
+      "version": "12.18.0",
+      "firstSeen": "2026-08-21",
+      "n": 65,
+      "oneStarPct": 20,
+      "baselineOneStarPct": 23.4,
+      "z": -0.64,
+      "lowStarN": 13,
+      "crashMentionsN": 0,
+      "crashSharePct": 0
+    },
+    {
+      "version": "12.18.1",
+      "firstSeen": "2026-09-09",
+      "n": 95,
+      "oneStarPct": 25.3,
+      "baselineOneStarPct": 23.2,
+      "z": 0.48,
+      "lowStarN": 26,
+      "crashMentionsN": 4,
+      "crashSharePct": 15.4
+    },
+    {
+      "version": "12.19.0",
+      "firstSeen": "2026-09-21",
+      "n": 124,
+      "oneStarPct": 28.2,
+      "baselineOneStarPct": 23,
+      "z": 1.38,
+      "lowStarN": 38,
+      "crashMentionsN": 10,
+      "crashSharePct": 26.3
+    },
+    {
+      "version": "12.20.0",
+      "firstSeen": "2026-10-06",
+      "n": 108,
+      "oneStarPct": 23.1,
+      "baselineOneStarPct": 23.3,
+      "z": -0.04,
+      "lowStarN": 29,
+      "crashMentionsN": 5,
+      "crashSharePct": 17.2
+    },
+    {
+      "version": "12.21.0",
+      "firstSeen": "2026-10-23",
+      "n": 66,
+      "oneStarPct": 21.2,
+      "baselineOneStarPct": 23.3,
+      "z": -0.41,
+      "lowStarN": 19,
+      "crashMentionsN": 3,
+      "crashSharePct": 15.8
+    },
+    {
+      "version": "12.22.0",
+      "firstSeen": "2026-11-08",
+      "n": 55,
+      "oneStarPct": 12.7,
+      "baselineOneStarPct": 23.5,
+      "z": -1.89,
+      "lowStarN": 9,
+      "crashMentionsN": 2,
+      "crashSharePct": 22.2
+    },
+    {
+      "version": "12.24.0",
+      "firstSeen": "2026-12-01",
+      "n": 44,
+      "oneStarPct": 36.4,
+      "baselineOneStarPct": 23,
+      "z": 2.1,
+      "lowStarN": 17,
+      "crashMentionsN": 2,
+      "crashSharePct": 11.8
+    }
+  ],
+  "replyHistory": [
+    {
+      "quarter": "2022-Q4",
+      "lowStarN": 23,
+      "repliedN": 23,
+      "repliedPct": 100
+    },
+    {
+      "quarter": "2023-Q1",
+      "lowStarN": 171,
+      "repliedN": 168,
+      "repliedPct": 98.2
+    },
+    {
+      "quarter": "2023-Q2",
+      "lowStarN": 153,
+      "repliedN": 148,
+      "repliedPct": 96.7
+    },
+    {
+      "quarter": "2023-Q3",
+      "lowStarN": 212,
+      "repliedN": 205,
+      "repliedPct": 96.7
+    },
+    {
+      "quarter": "2023-Q4",
+      "lowStarN": 238,
+      "repliedN": 229,
+      "repliedPct": 96.2
+    },
+    {
+      "quarter": "2024-Q1",
+      "lowStarN": 219,
+      "repliedN": 210,
+      "repliedPct": 95.9
+    },
+    {
+      "quarter": "2024-Q2",
+      "lowStarN": 194,
+      "repliedN": 100,
+      "repliedPct": 51.5
+    },
+    {
+      "quarter": "2024-Q3",
+      "lowStarN": 228,
+      "repliedN": 6,
+      "repliedPct": 2.6
+    },
+    {
+      "quarter": "2024-Q4",
+      "lowStarN": 199,
+      "repliedN": 1,
+      "repliedPct": 0.5
+    },
+    {
+      "quarter": "2025-Q1",
+      "lowStarN": 252,
+      "repliedN": 10,
+      "repliedPct": 4
+    },
+    {
+      "quarter": "2025-Q2",
+      "lowStarN": 234,
+      "repliedN": 7,
+      "repliedPct": 3
+    },
+    {
+      "quarter": "2025-Q3",
+      "lowStarN": 215,
+      "repliedN": 20,
+      "repliedPct": 9.3
+    },
+    {
+      "quarter": "2025-Q4",
+      "lowStarN": 182,
+      "repliedN": 24,
+      "repliedPct": 13.2
+    },
+    {
+      "quarter": "2026-Q1",
+      "lowStarN": 167,
+      "repliedN": 4,
+      "repliedPct": 2.4
+    },
+    {
+      "quarter": "2026-Q2",
+      "lowStarN": 209,
+      "repliedN": 1,
+      "repliedPct": 0.5
+    },
+    {
+      "quarter": "2026-Q3",
+      "lowStarN": 209,
+      "repliedN": 1,
+      "repliedPct": 0.5
+    },
+    {
+      "quarter": "2026-Q4",
+      "lowStarN": 124,
+      "repliedN": 3,
+      "repliedPct": 2.4
+    }
+  ],
+  "unansweredCritical60dN": 91,
+  "labelCoverage": {
+    "current": 1085,
+    "stale": 0,
+    "unlabelled": 0
+  },
+  "validation": [
+    {
+      "round": "round1",
+      "checked": 50,
+      "correct": 45,
+      "pct": 90
+    }
+  ],
+  "changesSincePrevious": {
+    "previous": "2026-12-07",
+    "items": [
+      "Store rating 4.64 → 4.64 (-0.00); ratings 116737 → 116902 (+165); version 12.24.0 → 12.24.0.",
+      "Written reviews, last 30 days: average 3.88 → 3.81; 1★ share 22.9% → 24.3% (n 140 → 140).",
+      "Developer replies to 1-2★ (last 30 days): 0% → 0%.",
+      "Newly flagged version 12.24.0: 1★ 36.4% vs 23% baseline (n=44)."
+    ]
+  }
+}

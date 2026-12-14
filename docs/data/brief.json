@@ -1,245 +1,245 @@
 {
   "app": "com.moveinsync.ets",
-  "asOf": "2026-12-05",
-  "runDate": "2026-12-07",
-  "generatedAt": "2026-12-07T11:58:16.096Z",
+  "asOf": "2026-12-13",
+  "runDate": "2026-12-14",
+  "generatedAt": "2026-12-14T17:54:22.177Z",
   "labelProvider": "jev",
   "labelModel": "typesafe/jev-1.13-20260917",
   "taxonomyVersion": "ef37ad8ac4",
   "store": {
-    "collectedAt": "2026-12-07T11:58:08.033Z",
-    "score": 4.6405816,
-    "ratings": 116737,
-    "reviews": 23905,
+    "collectedAt": "2026-12-14T17:54:15.710Z",
+    "score": 4.636735,
+    "ratings": 116902,
+    "reviews": 23927,
     "histogram": {
-      "1": 7520,
-      "2": 864,
-      "3": 1197,
-      "4": 6884,
-      "5": 100268
+      "1": 7610,
+      "2": 871,
+      "3": 1213,
+      "4": 6976,
+      "5": 100226
     },
     "version": "12.24.0",
-    "updated": "2026-11-25T18:05:25.000Z"
+    "updated": "2026-12-10T11:19:08.000Z"
   },
   "windows": {
     "d7": {
-      "n": 27,
-      "mean": 3.15,
-      "oneStarN": 11,
-      "oneStarPct": 40.7,
-      "lowN": 12,
+      "n": 35,
+      "mean": 3.37,
+      "oneStarN": 12,
+      "oneStarPct": 34.3,
+      "lowN": 13,
       "lowRepliedN": 0,
       "lowRepliedPct": 0
     },
     "d30": {
       "n": 140,
-      "mean": 3.88,
-      "oneStarN": 32,
-      "oneStarPct": 22.9,
-      "lowN": 37,
+      "mean": 3.81,
+      "oneStarN": 34,
+      "oneStarPct": 24.3,
+      "lowN": 39,
       "lowRepliedN": 0,
       "lowRepliedPct": 0
     },
     "prev30": {
-      "n": 225,
-      "mean": 3.82,
-      "oneStarN": 56,
-      "oneStarPct": 24.9,
-      "lowN": 64,
+      "n": 190,
+      "mean": 3.78,
+      "oneStarN": 47,
+      "oneStarPct": 24.7,
+      "lowN": 55,
       "lowRepliedN": 3,
-      "lowRepliedPct": 4.7
+      "lowRepliedPct": 5.5
     },
     "d90": {
-      "n": 605,
-      "mean": 3.85,
-      "oneStarN": 147,
-      "oneStarPct": 24.3,
-      "lowN": 167,
+      "n": 581,
+      "mean": 3.79,
+      "oneStarN": 148,
+      "oneStarPct": 25.5,
+      "lowN": 168,
       "lowRepliedN": 3,
       "lowRepliedPct": 1.8
     },
     "d365": {
-      "n": 2745,
+      "n": 2712,
       "mean": 3.85,
-      "oneStarN": 654,
+      "oneStarN": 645,
       "oneStarPct": 23.8,
-      "lowN": 738,
-      "lowRepliedN": 15,
-      "lowRepliedPct": 2
+      "lowN": 726,
+      "lowRepliedN": 10,
+      "lowRepliedPct": 1.4
     }
   },
   "weekly": [
     {
-      "weekEnding": "2026-06-13",
-      "n": 61,
-      "oneStarN": 15,
-      "oneStarPct": 24.6
-    },
-    {
-      "weekEnding": "2026-06-20",
-      "n": 65,
+      "weekEnding": "2026-06-21",
+      "n": 66,
       "oneStarN": 19,
-      "oneStarPct": 29.2
+      "oneStarPct": 28.8
     },
     {
-      "weekEnding": "2026-06-27",
+      "weekEnding": "2026-06-28",
+      "n": 61,
+      "oneStarN": 21,
+      "oneStarPct": 34.4
+    },
+    {
+      "weekEnding": "2026-07-05",
+      "n": 76,
+      "oneStarN": 25,
+      "oneStarPct": 32.9
+    },
+    {
+      "weekEnding": "2026-07-12",
+      "n": 76,
+      "oneStarN": 15,
+      "oneStarPct": 19.7
+    },
+    {
+      "weekEnding": "2026-07-19",
+      "n": 55,
+      "oneStarN": 10,
+      "oneStarPct": 18.2
+    },
+    {
+      "weekEnding": "2026-07-26",
+      "n": 49,
+      "oneStarN": 7,
+      "oneStarPct": 14.3
+    },
+    {
+      "weekEnding": "2026-08-02",
+      "n": 57,
+      "oneStarN": 11,
+      "oneStarPct": 19.3
+    },
+    {
+      "weekEnding": "2026-08-09",
       "n": 61,
       "oneStarN": 19,
       "oneStarPct": 31.1
     },
     {
-      "weekEnding": "2026-07-04",
-      "n": 76,
-      "oneStarN": 28,
-      "oneStarPct": 36.8
+      "weekEnding": "2026-08-16",
+      "n": 55,
+      "oneStarN": 17,
+      "oneStarPct": 30.9
     },
     {
-      "weekEnding": "2026-07-11",
-      "n": 78,
-      "oneStarN": 14,
-      "oneStarPct": 17.9
+      "weekEnding": "2026-08-23",
+      "n": 59,
+      "oneStarN": 15,
+      "oneStarPct": 25.4
     },
     {
-      "weekEnding": "2026-07-18",
-      "n": 56,
-      "oneStarN": 11,
+      "weekEnding": "2026-08-30",
+      "n": 52,
+      "oneStarN": 13,
+      "oneStarPct": 25
+    },
+    {
+      "weekEnding": "2026-09-06",
+      "n": 50,
+      "oneStarN": 13,
+      "oneStarPct": 26
+    },
+    {
+      "weekEnding": "2026-09-13",
+      "n": 51,
+      "oneStarN": 10,
       "oneStarPct": 19.6
     },
     {
-      "weekEnding": "2026-07-25",
-      "n": 47,
-      "oneStarN": 6,
-      "oneStarPct": 12.8
-    },
-    {
-      "weekEnding": "2026-08-01",
-      "n": 56,
-      "oneStarN": 10,
-      "oneStarPct": 17.9
-    },
-    {
-      "weekEnding": "2026-08-08",
-      "n": 60,
-      "oneStarN": 19,
-      "oneStarPct": 31.7
-    },
-    {
-      "weekEnding": "2026-08-15",
-      "n": 57,
-      "oneStarN": 18,
-      "oneStarPct": 31.6
-    },
-    {
-      "weekEnding": "2026-08-22",
-      "n": 61,
-      "oneStarN": 16,
-      "oneStarPct": 26.2
-    },
-    {
-      "weekEnding": "2026-08-29",
-      "n": 50,
-      "oneStarN": 11,
-      "oneStarPct": 22
-    },
-    {
-      "weekEnding": "2026-09-05",
-      "n": 49,
+      "weekEnding": "2026-09-20",
+      "n": 67,
       "oneStarN": 15,
-      "oneStarPct": 30.6
+      "oneStarPct": 22.4
     },
     {
-      "weekEnding": "2026-09-12",
-      "n": 54,
-      "oneStarN": 10,
-      "oneStarPct": 18.5
-    },
-    {
-      "weekEnding": "2026-09-19",
-      "n": 64,
-      "oneStarN": 15,
-      "oneStarPct": 23.4
-    },
-    {
-      "weekEnding": "2026-09-26",
-      "n": 58,
-      "oneStarN": 17,
-      "oneStarPct": 29.3
-    },
-    {
-      "weekEnding": "2026-10-03",
-      "n": 41,
-      "oneStarN": 12,
-      "oneStarPct": 29.3
-    },
-    {
-      "weekEnding": "2026-10-10",
-      "n": 63,
-      "oneStarN": 18,
-      "oneStarPct": 28.6
-    },
-    {
-      "weekEnding": "2026-10-17",
+      "weekEnding": "2026-09-27",
       "n": 55,
-      "oneStarN": 13,
-      "oneStarPct": 23.6
+      "oneStarN": 17,
+      "oneStarPct": 30.9
     },
     {
-      "weekEnding": "2026-10-24",
+      "weekEnding": "2026-10-04",
       "n": 43,
-      "oneStarN": 9,
-      "oneStarPct": 20.9
+      "oneStarN": 13,
+      "oneStarPct": 30.2
     },
     {
-      "weekEnding": "2026-10-31",
-      "n": 44,
-      "oneStarN": 9,
-      "oneStarPct": 20.5
+      "weekEnding": "2026-10-11",
+      "n": 63,
+      "oneStarN": 17,
+      "oneStarPct": 27
     },
     {
-      "weekEnding": "2026-11-07",
-      "n": 57,
-      "oneStarN": 14,
-      "oneStarPct": 24.6
+      "weekEnding": "2026-10-18",
+      "n": 52,
+      "oneStarN": 13,
+      "oneStarPct": 25
     },
     {
-      "weekEnding": "2026-11-14",
+      "weekEnding": "2026-10-25",
+      "n": 43,
+      "oneStarN": 10,
+      "oneStarPct": 23.3
+    },
+    {
+      "weekEnding": "2026-11-01",
+      "n": 49,
+      "oneStarN": 10,
+      "oneStarPct": 20.4
+    },
+    {
+      "weekEnding": "2026-11-08",
+      "n": 51,
+      "oneStarN": 12,
+      "oneStarPct": 23.5
+    },
+    {
+      "weekEnding": "2026-11-15",
       "n": 33,
       "oneStarN": 10,
       "oneStarPct": 30.3
     },
     {
-      "weekEnding": "2026-11-21",
-      "n": 34,
-      "oneStarN": 5,
-      "oneStarPct": 14.7
+      "weekEnding": "2026-11-22",
+      "n": 37,
+      "oneStarN": 6,
+      "oneStarPct": 16.2
     },
     {
-      "weekEnding": "2026-11-28",
-      "n": 35,
-      "oneStarN": 4,
-      "oneStarPct": 11.4
+      "weekEnding": "2026-11-29",
+      "n": 33,
+      "oneStarN": 3,
+      "oneStarPct": 9.1
     },
     {
-      "weekEnding": "2026-12-05",
-      "n": 27,
+      "weekEnding": "2026-12-06",
+      "n": 26,
       "oneStarN": 11,
-      "oneStarPct": 40.7
+      "oneStarPct": 42.3
+    },
+    {
+      "weekEnding": "2026-12-13",
+      "n": 35,
+      "oneStarN": 12,
+      "oneStarPct": 34.3
     }
   ],
   "low90": {
-    "n": 167,
+    "n": 168,
     "noSignalN": 28,
-    "withSignalN": 139,
+    "withSignalN": 140,
     "escalationFailureN": 12,
-    "employerPolicyN": 5,
-    "recentUpdateN": 10,
+    "employerPolicyN": 6,
+    "recentUpdateN": 11,
     "safetyN": 10
   },
   "causeSplit90": {
     "app": 100,
-    "ops": 30,
+    "ops": 32,
     "employer_config": 1,
-    "unclear": 8
+    "unclear": 7
   },
   "issues": [
     {
@@ -247,22 +247,22 @@
       "label": "App crashes, won't open, or freezes",
       "owner": "Engineering",
       "stage": "Launch / stability",
-      "primaryN90": 28,
-      "mentionsN90": 30,
-      "shareOfLowWithSignalPct": 20.1,
+      "primaryN90": 30,
+      "mentionsN90": 32,
+      "shareOfLowWithSignalPct": 21.4,
       "last30N": 5,
-      "last30Pct": 13.5,
-      "prior60N": 23,
-      "prior60Pct": 17.7,
+      "last30Pct": 12.8,
+      "prior60N": 25,
+      "prior60Pct": 19.4,
       "cause": "app",
-      "causeSharePct": 92.9,
-      "meanSeverity": 1.9,
+      "causeSharePct": 93.3,
+      "meanSeverity": 1.91,
       "meanConfidence": 0.97,
       "affectedVersions": "12.19.0 (10); 12.20.0 (5); 12.18.1 (4)",
-      "dateRange": "2026-09-15 to 2026-11-25",
-      "devices": "oneplus (1); pixel (1); vivo (1); android 17 (1)",
+      "dateRange": "2026-09-15 to 2026-12-09",
+      "devices": "iphone (1); oneplus (1); pixel (1); vivo (1)",
       "confidence": "high",
-      "priority": 27.5
+      "priority": 29.6
     },
     {
       "issue": "driver_vehicle_service",
@@ -272,63 +272,85 @@
       "primaryN90": 18,
       "mentionsN90": 33,
       "shareOfLowWithSignalPct": 12.9,
-      "last30N": 1,
-      "last30Pct": 2.7,
-      "prior60N": 17,
-      "prior60Pct": 13.1,
+      "last30N": 4,
+      "last30Pct": 10.3,
+      "prior60N": 14,
+      "prior60Pct": 10.9,
       "cause": "ops",
       "causeSharePct": 88.9,
-      "meanSeverity": 1.61,
+      "meanSeverity": 1.64,
       "meanConfidence": 0.76,
-      "affectedVersions": "12.20.0 (9); 12.19.0 (5); 12.18.1 (4)",
-      "dateRange": "2026-09-08 to 2026-12-03",
+      "affectedVersions": "12.20.0 (9); 12.19.0 (5); 12.24.0 (3)",
+      "dateRange": "2026-09-15 to 2026-12-13",
       "devices": "",
       "confidence": "medium",
-      "priority": 20.5
+      "priority": 20.9
     },
     {
       "issue": "login_otp_session",
       "label": "Login, OTP, or getting logged out",
       "owner": "Engineering",
       "stage": "Login / OTP",
-      "primaryN90": 13,
+      "primaryN90": 12,
       "mentionsN90": 17,
-      "shareOfLowWithSignalPct": 9.4,
-      "last30N": 3,
-      "last30Pct": 8.1,
-      "prior60N": 10,
-      "prior60Pct": 7.7,
+      "shareOfLowWithSignalPct": 8.6,
+      "last30N": 4,
+      "last30Pct": 10.3,
+      "prior60N": 8,
+      "prior60Pct": 6.2,
       "cause": "app",
-      "causeSharePct": 92.3,
+      "causeSharePct": 91.7,
       "meanSeverity": 1.94,
-      "meanConfidence": 0.87,
-      "affectedVersions": "12.19.0 (3); 12.20.0 (2); 12.24.0 (1)",
-      "dateRange": "2026-09-09 to 2026-12-02",
-      "devices": "",
+      "meanConfidence": 0.86,
+      "affectedVersions": "12.24.0 (3); 12.19.0 (3); 12.20.0 (2)",
+      "dateRange": "2026-09-24 to 2026-12-09",
+      "devices": "iphone (1)",
       "confidence": "medium",
-      "priority": 14.5
+      "priority": 14.1
     },
     {
       "issue": "support_escalation",
       "label": "Support unreachable or complaint ignored",
       "owner": "Customer Implementation",
       "stage": "Support / escalation",
-      "primaryN90": 9,
+      "primaryN90": 10,
       "mentionsN90": 22,
-      "shareOfLowWithSignalPct": 6.5,
-      "last30N": 4,
-      "last30Pct": 10.8,
-      "prior60N": 5,
-      "prior60Pct": 3.8,
+      "shareOfLowWithSignalPct": 7.1,
+      "last30N": 3,
+      "last30Pct": 7.7,
+      "prior60N": 7,
+      "prior60Pct": 5.4,
       "cause": "ops",
-      "causeSharePct": 55.6,
-      "meanSeverity": 1.64,
-      "meanConfidence": 0.79,
+      "causeSharePct": 60,
+      "meanSeverity": 1.59,
+      "meanConfidence": 0.77,
       "affectedVersions": "12.19.0 (5); 12.20.0 (4); 12.22.0 (2)",
-      "dateRange": "2026-09-11 to 2026-12-01",
+      "dateRange": "2026-09-15 to 2026-12-08",
       "devices": "",
-      "confidence": "low",
+      "confidence": "medium",
       "priority": 12.7
+    },
+    {
+      "issue": "tracking_eta",
+      "label": "Live tracking or ETA",
+      "owner": "Engineering",
+      "stage": "Live tracking / ETA",
+      "primaryN90": 14,
+      "mentionsN90": 20,
+      "shareOfLowWithSignalPct": 10,
+      "last30N": 7,
+      "last30Pct": 17.9,
+      "prior60N": 7,
+      "prior60Pct": 5.4,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1.45,
+      "meanConfidence": 0.86,
+      "affectedVersions": "12.19.0 (6); 12.22.0 (3); 12.24.0 (2)",
+      "dateRange": "2026-09-15 to 2026-12-07",
+      "devices": "",
+      "confidence": "medium",
+      "priority": 12.3
     },
     {
       "issue": "ui_confusing",
@@ -337,9 +359,9 @@
       "stage": "Usability / redesign",
       "primaryN90": 13,
       "mentionsN90": 21,
-      "shareOfLowWithSignalPct": 9.4,
+      "shareOfLowWithSignalPct": 9.3,
       "last30N": 2,
-      "last30Pct": 5.4,
+      "last30Pct": 5.1,
       "prior60N": 11,
       "prior60Pct": 8.5,
       "cause": "app",
@@ -358,43 +380,43 @@
       "owner": "Product",
       "stage": "Booking",
       "primaryN90": 8,
-      "mentionsN90": 16,
-      "shareOfLowWithSignalPct": 5.8,
+      "mentionsN90": 15,
+      "shareOfLowWithSignalPct": 5.7,
       "last30N": 3,
-      "last30Pct": 8.1,
+      "last30Pct": 7.7,
       "prior60N": 5,
-      "prior60Pct": 3.8,
+      "prior60Pct": 3.9,
       "cause": "app",
       "causeSharePct": 87.5,
-      "meanSeverity": 1.94,
+      "meanSeverity": 2,
       "meanConfidence": 0.78,
       "affectedVersions": "12.20.0 (6); 12.19.0 (4); 12.24.0 (2)",
-      "dateRange": "2026-09-10 to 2026-12-02",
+      "dateRange": "2026-09-17 to 2026-12-02",
       "devices": "",
       "confidence": "low",
-      "priority": 11.6
+      "priority": 11.5
     },
     {
-      "issue": "tracking_eta",
-      "label": "Live tracking or ETA",
-      "owner": "Engineering",
-      "stage": "Live tracking / ETA",
-      "primaryN90": 13,
-      "mentionsN90": 19,
-      "shareOfLowWithSignalPct": 9.4,
-      "last30N": 5,
-      "last30Pct": 13.5,
-      "prior60N": 8,
-      "prior60Pct": 6.2,
+      "issue": "boarding_checkin",
+      "label": "Boarding, check-in, QR or no-show marking",
+      "owner": "Product",
+      "stage": "Boarding / check-in",
+      "primaryN90": 6,
+      "mentionsN90": 13,
+      "shareOfLowWithSignalPct": 4.3,
+      "last30N": 3,
+      "last30Pct": 7.7,
+      "prior60N": 3,
+      "prior60Pct": 2.3,
       "cause": "app",
-      "causeSharePct": 100,
-      "meanSeverity": 1.37,
-      "meanConfidence": 0.85,
-      "affectedVersions": "12.19.0 (6); 12.22.0 (3); 12.21.0 (2)",
-      "dateRange": "2026-09-08 to 2026-12-01",
+      "causeSharePct": 83.3,
+      "meanSeverity": 1.77,
+      "meanConfidence": 0.64,
+      "affectedVersions": "12.23.0 (2); 12.20.0 (2); 12.24.0 (1)",
+      "dateRange": "2026-09-17 to 2026-12-10",
       "devices": "",
-      "confidence": "medium",
-      "priority": 11
+      "confidence": "low",
+      "priority": 8.4
     },
     {
       "issue": "safety_incident",
@@ -403,64 +425,20 @@
       "stage": "Safety",
       "primaryN90": 3,
       "mentionsN90": 10,
-      "shareOfLowWithSignalPct": 2.2,
-      "last30N": 3,
-      "last30Pct": 8.1,
-      "prior60N": 0,
-      "prior60Pct": 0,
+      "shareOfLowWithSignalPct": 2.1,
+      "last30N": 1,
+      "last30Pct": 2.6,
+      "prior60N": 2,
+      "prior60Pct": 1.6,
       "cause": "ops",
       "causeSharePct": 100,
       "meanSeverity": 2.4,
       "meanConfidence": 0.88,
       "affectedVersions": "12.21.0 (2); 12.24.0 (1); 12.22.0 (1)",
-      "dateRange": "2026-09-09 to 2026-12-03",
+      "dateRange": "2026-09-15 to 2026-12-11",
       "devices": "",
       "confidence": "low",
       "priority": 7.8
-    },
-    {
-      "issue": "boarding_checkin",
-      "label": "Boarding, check-in, QR or no-show marking",
-      "owner": "Product",
-      "stage": "Boarding / check-in",
-      "primaryN90": 5,
-      "mentionsN90": 12,
-      "shareOfLowWithSignalPct": 3.6,
-      "last30N": 3,
-      "last30Pct": 8.1,
-      "prior60N": 2,
-      "prior60Pct": 1.5,
-      "cause": "app",
-      "causeSharePct": 80,
-      "meanSeverity": 1.75,
-      "meanConfidence": 0.7,
-      "affectedVersions": "12.23.0 (2); 12.20.0 (2); 12.21.0 (1)",
-      "dateRange": "2026-09-17 to 2026-12-02",
-      "devices": "",
-      "confidence": "low",
-      "priority": 7.4
-    },
-    {
-      "issue": "notifications",
-      "label": "Notifications",
-      "owner": "Product",
-      "stage": "Notifications",
-      "primaryN90": 5,
-      "mentionsN90": 13,
-      "shareOfLowWithSignalPct": 3.6,
-      "last30N": 0,
-      "last30Pct": 0,
-      "prior60N": 5,
-      "prior60Pct": 3.8,
-      "cause": "app",
-      "causeSharePct": 100,
-      "meanSeverity": 1.62,
-      "meanConfidence": 0.99,
-      "affectedVersions": "12.18.1 (3); 12.21.0 (2); 12.19.0 (2)",
-      "dateRange": "2026-09-09 to 2026-12-03",
-      "devices": "",
-      "confidence": "low",
-      "priority": 7.3
     },
     {
       "issue": "other",
@@ -469,17 +447,17 @@
       "stage": "Other",
       "primaryN90": 10,
       "mentionsN90": 10,
-      "shareOfLowWithSignalPct": 7.2,
+      "shareOfLowWithSignalPct": 7.1,
       "last30N": 3,
-      "last30Pct": 8.1,
+      "last30Pct": 7.7,
       "prior60N": 7,
       "prior60Pct": 5.4,
       "cause": "app",
-      "causeSharePct": 100,
+      "causeSharePct": 90,
       "meanSeverity": 1.3,
-      "meanConfidence": 0.67,
-      "affectedVersions": "12.21.0 (3); 12.18.1 (2); 12.19.0 (2)",
-      "dateRange": "2026-09-07 to 2026-12-05",
+      "meanConfidence": 0.66,
+      "affectedVersions": "12.21.0 (3); 12.24.0 (2); 12.18.1 (2)",
+      "dateRange": "2026-09-19 to 2026-12-08",
       "devices": "",
       "confidence": "medium",
       "priority": 6.5
@@ -489,22 +467,44 @@
       "label": "Routing, ride length, or pickup time",
       "owner": "Product",
       "stage": "Routing / pickup time",
-      "primaryN90": 7,
+      "primaryN90": 5,
       "mentionsN90": 12,
-      "shareOfLowWithSignalPct": 5,
-      "last30N": 1,
-      "last30Pct": 2.7,
-      "prior60N": 6,
-      "prior60Pct": 4.6,
+      "shareOfLowWithSignalPct": 3.6,
+      "last30N": 0,
+      "last30Pct": 0,
+      "prior60N": 5,
+      "prior60Pct": 3.9,
       "cause": "ops",
-      "causeSharePct": 57.1,
-      "meanSeverity": 1.33,
-      "meanConfidence": 0.97,
-      "affectedVersions": "12.19.0 (4); 12.20.0 (2); 12.21.0 (1)",
-      "dateRange": "2026-09-07 to 2026-11-12",
+      "causeSharePct": 80,
+      "meanSeverity": 1.5,
+      "meanConfidence": 0.99,
+      "affectedVersions": "12.19.0 (4); 12.24.0 (2); 12.20.0 (2)",
+      "dateRange": "2026-09-15 to 2026-12-13",
       "devices": "",
       "confidence": "low",
-      "priority": 6.3
+      "priority": 6.4
+    },
+    {
+      "issue": "notifications",
+      "label": "Notifications",
+      "owner": "Product",
+      "stage": "Notifications",
+      "primaryN90": 4,
+      "mentionsN90": 12,
+      "shareOfLowWithSignalPct": 2.9,
+      "last30N": 0,
+      "last30Pct": 0,
+      "prior60N": 4,
+      "prior60Pct": 3.1,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1.5,
+      "meanConfidence": 0.98,
+      "affectedVersions": "12.18.1 (3); 12.21.0 (2); 12.19.0 (2)",
+      "dateRange": "2026-09-16 to 2026-12-03",
+      "devices": "",
+      "confidence": "low",
+      "priority": 6
     },
     {
       "issue": "performance_slow",
@@ -515,7 +515,7 @@
       "mentionsN90": 4,
       "shareOfLowWithSignalPct": 2.9,
       "last30N": 1,
-      "last30Pct": 2.7,
+      "last30Pct": 2.6,
       "prior60N": 3,
       "prior60Pct": 2.3,
       "cause": "app",
@@ -527,6 +527,28 @@
       "devices": "",
       "confidence": "low",
       "priority": 2
+    },
+    {
+      "issue": "profile_settings",
+      "label": "Profile, address or settings",
+      "owner": "Product",
+      "stage": "Profile / settings",
+      "primaryN90": 1,
+      "mentionsN90": 1,
+      "shareOfLowWithSignalPct": 0.7,
+      "last30N": 1,
+      "last30Pct": 2.6,
+      "prior60N": 0,
+      "prior60Pct": 0,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1,
+      "meanConfidence": 1,
+      "affectedVersions": "12.24.0 (1)",
+      "dateRange": "2026-12-11 to 2026-12-11",
+      "devices": "",
+      "confidence": "low",
+      "priority": 0.5
     }
   ],
   "versionFlags": [
@@ -535,8 +557,8 @@
       "firstSeen": "2026-08-21",
       "n": 65,
       "oneStarPct": 20,
-      "baselineOneStarPct": 23.5,
-      "z": -0.66,
+      "baselineOneStarPct": 23.4,
+      "z": -0.64,
       "lowStarN": 13,
       "crashMentionsN": 0,
       "crashSharePct": 0
@@ -546,8 +568,8 @@
       "firstSeen": "2026-09-09",
       "n": 95,
       "oneStarPct": 25.3,
-      "baselineOneStarPct": 23.3,
-      "z": 0.45,
+      "baselineOneStarPct": 23.2,
+      "z": 0.48,
       "lowStarN": 26,
       "crashMentionsN": 4,
       "crashSharePct": 15.4
@@ -557,8 +579,8 @@
       "firstSeen": "2026-09-21",
       "n": 124,
       "oneStarPct": 28.2,
-      "baselineOneStarPct": 23.1,
-      "z": 1.34,
+      "baselineOneStarPct": 23,
+      "z": 1.38,
       "lowStarN": 38,
       "crashMentionsN": 10,
       "crashSharePct": 26.3
@@ -566,10 +588,10 @@
     {
       "version": "12.20.0",
       "firstSeen": "2026-10-06",
-      "n": 109,
-      "oneStarPct": 22.9,
-      "baselineOneStarPct": 23.4,
-      "z": -0.12,
+      "n": 108,
+      "oneStarPct": 23.1,
+      "baselineOneStarPct": 23.3,
+      "z": -0.04,
       "lowStarN": 29,
       "crashMentionsN": 5,
       "crashSharePct": 17.2
@@ -579,8 +601,8 @@
       "firstSeen": "2026-10-23",
       "n": 66,
       "oneStarPct": 21.2,
-      "baselineOneStarPct": 23.4,
-      "z": -0.43,
+      "baselineOneStarPct": 23.3,
+      "z": -0.41,
       "lowStarN": 19,
       "crashMentionsN": 3,
       "crashSharePct": 15.8
@@ -590,18 +612,29 @@
       "firstSeen": "2026-11-08",
       "n": 55,
       "oneStarPct": 12.7,
-      "baselineOneStarPct": 23.6,
-      "z": -1.9,
+      "baselineOneStarPct": 23.5,
+      "z": -1.89,
       "lowStarN": 9,
       "crashMentionsN": 2,
       "crashSharePct": 22.2
+    },
+    {
+      "version": "12.24.0",
+      "firstSeen": "2026-12-01",
+      "n": 44,
+      "oneStarPct": 36.4,
+      "baselineOneStarPct": 23,
+      "z": 2.1,
+      "lowStarN": 17,
+      "crashMentionsN": 2,
+      "crashSharePct": 11.8
     }
   ],
   "replyHistory": [
     {
       "quarter": "2022-Q4",
-      "lowStarN": 31,
-      "repliedN": 31,
+      "lowStarN": 23,
+      "repliedN": 23,
       "repliedPct": 100
     },
     {
@@ -666,7 +699,7 @@
     },
     {
       "quarter": "2025-Q3",
-      "lowStarN": 216,
+      "lowStarN": 215,
       "repliedN": 20,
       "repliedPct": 9.3
     },
@@ -696,14 +729,14 @@
     },
     {
       "quarter": "2026-Q4",
-      "lowStarN": 111,
+      "lowStarN": 124,
       "repliedN": 3,
-      "repliedPct": 2.7
+      "repliedPct": 2.4
     }
   ],
-  "unansweredCritical60dN": 98,
+  "unansweredCritical60dN": 91,
   "labelCoverage": {
-    "current": 1069,
+    "current": 1085,
     "stale": 0,
     "unlabelled": 0
   },
@@ -716,18 +749,18 @@
     }
   ],
   "changesSincePrevious": {
-    "previous": "2026-11-30",
+    "previous": "2026-12-07",
     "items": [
-      "Store rating 4.64 → 4.64 (-0.00); ratings 116592 → 116737 (+145); version 12.23.0 → 12.24.0.",
-      "Written reviews, last 30 days: average 3.99 → 3.88; 1★ share 19.8% → 22.9% (n 167 → 140).",
+      "Store rating 4.64 → 4.64 (-0.00); ratings 116737 → 116902 (+165); version 12.24.0 → 12.24.0.",
+      "Written reviews, last 30 days: average 3.88 → 3.81; 1★ share 22.9% → 24.3% (n 140 → 140).",
       "Developer replies to 1-2★ (last 30 days): 0% → 0%.",
-      "Login, OTP, or getting logged out: 16 → 13 main-complaint reviews in the 90-day window."
+      "Newly flagged version 12.24.0: 1★ 36.4% vs 23% baseline (n=44)."
     ]
   },
   "verdict": {
     "direction": "steady",
-    "headline": "Holding steady. App crashes, won't open, or freezes is the top complaint.",
-    "detail": "1★ share of written reviews is 22.9% over the last 30 days against 24.9% the 30 days before.",
+    "headline": "Holding steady, but version 12.24.0 is hurting the rating.",
+    "detail": "36.4% of reviews on 12.24.0 are 1★ against 23% for other versions (n=44), and 2 of its 17 low-star reviews say the app crashes or will not open. Across all versions, app crashes, won't open, or freezes leads the last 90 days.",
     "firstMove": {
       "owner": "Engineering",
       "check": "Play Console > Android vitals: crash and ANR rate for the newest version vs the previous one, split by device and Android version. Search crash logs for the 'not installed from Play Store' path."
@@ -842,7 +875,7 @@
       "lowStarN": 13,
       "crashMentionsN": 0,
       "flagged": false,
-      "z": -0.66
+      "z": -0.64
     },
     {
       "version": "12.18.1",
@@ -853,7 +886,7 @@
       "lowStarN": 26,
       "crashMentionsN": 4,
       "flagged": false,
-      "z": 0.45
+      "z": 0.48
     },
     {
       "version": "12.19.0",
@@ -864,18 +897,18 @@
       "lowStarN": 38,
       "crashMentionsN": 10,
       "flagged": false,
-      "z": 1.34
+      "z": 1.38
     },
     {
       "version": "12.20.0",
       "firstSeen": "2026-10-06",
-      "n": 109,
+      "n": 108,
       "oneStarN": 25,
-      "oneStarPct": 22.9,
+      "oneStarPct": 23.1,
       "lowStarN": 29,
       "crashMentionsN": 5,
       "flagged": false,
-      "z": -0.12
+      "z": -0.04
     },
     {
       "version": "12.21.0",
@@ -886,7 +919,7 @@
       "lowStarN": 19,
       "crashMentionsN": 3,
       "flagged": false,
-      "z": -0.43
+      "z": -0.41
     },
     {
       "version": "12.22.0",
@@ -897,7 +930,7 @@
       "lowStarN": 9,
       "crashMentionsN": 2,
       "flagged": false,
-      "z": -1.9
+      "z": -1.89
     },
     {
       "version": "12.23.0",
@@ -909,10 +942,35 @@
       "crashMentionsN": 0,
       "flagged": false,
       "z": null
+    },
+    {
+      "version": "12.24.0",
+      "firstSeen": "2026-12-01",
+      "n": 44,
+      "oneStarN": 16,
+      "oneStarPct": 36.4,
+      "lowStarN": 17,
+      "crashMentionsN": 2,
+      "flagged": true,
+      "z": 2.1
     }
   ],
   "baselineOneStarPct": 23.8,
   "replyQueue": [
+    {
+      "id": "f5431f64-6655-4b33-95e9-730869d483b8",
+      "date": "2026-12-11",
+      "stars": 1,
+      "version": null,
+      "text": "I was dropped by athlone police station because my driver didnt want to take me home and u was on a 10 o clock shift",
+      "issue": "Driver, vehicle or cab service (operations)",
+      "owner": "Transport Ops",
+      "severity": 3,
+      "safety": true,
+      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=f5431f64-6655-4b33-95e9-730869d483b8",
+      "draft": null,
+      "draftKind": null
+    },
     {
       "id": "49e64741-1ef8-4c30-98ce-9c940d9f7986",
       "date": "2026-12-03",
@@ -1026,18 +1084,102 @@
       "draftKind": "llm"
     },
     {
-      "id": "387a67a5-1843-45ee-b837-91d7eb1fccce",
-      "date": "2026-10-08",
+      "id": "05730243-7f05-4c0f-884e-04b8681d5c34",
+      "date": "2026-12-13",
       "stars": 1,
-      "version": "12.19.0",
-      "text": "your new update is a threat to person with medical condition. it just books you without informing if he's on waitlist or not. so annoying",
-      "issue": "Booking or scheduling a ride",
+      "version": "12.24.0",
+      "text": "I’ve never seen such a pathetic app. The cab arrives way earlier than the scheduled time, and on top of that, the drivers don't listen, refuse to wait, and leave before the scheduled time.",
+      "issue": "Driver, vehicle or cab service (operations)",
+      "owner": "Transport Ops",
+      "severity": 2,
+      "safety": false,
+      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=05730243-7f05-4c0f-884e-04b8681d5c34",
+      "draft": null,
+      "draftKind": null
+    },
+    {
+      "id": "8484d227-13ea-4bc3-b447-82fb8665bdb9",
+      "date": "2026-12-10",
+      "stars": 2,
+      "version": "12.24.0",
+      "text": "Do not pick the correct location on his Map. Employees always have a pick up problem.",
+      "issue": "Boarding, check-in, QR or no-show marking",
       "owner": "Product",
-      "severity": 3,
-      "safety": true,
-      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=387a67a5-1843-45ee-b837-91d7eb1fccce",
-      "draft": "We understand your concern about the booking process not clearly indicating waitlist status, which can be challenging, especially with medical conditions. Please email app@moveinsync.com with your registered phone number and details of a recent booking where this occurred so we can investigate.",
-      "draftKind": "llm"
+      "severity": 2,
+      "safety": false,
+      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=8484d227-13ea-4bc3-b447-82fb8665bdb9",
+      "draft": null,
+      "draftKind": null
+    },
+    {
+      "id": "ad0608ff-6a4d-4904-ac74-9cbd63ec36b8",
+      "date": "2026-12-09",
+      "stars": 1,
+      "version": "12.24.0",
+      "text": "Very very bad experience while login, their sms and gmail otp is not working, I request to technical team of MoveInSync to solve this.",
+      "issue": "Login, OTP, or getting logged out",
+      "owner": "Engineering",
+      "severity": 2,
+      "safety": false,
+      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=ad0608ff-6a4d-4904-ac74-9cbd63ec36b8",
+      "draft": null,
+      "draftKind": null
+    },
+    {
+      "id": "e1d5e90a-62a1-4010-b8ad-a6f690d00586",
+      "date": "2026-12-09",
+      "stars": 1,
+      "version": "12.24.0",
+      "text": "Unstable app. Keeps crashing on both Android and iPhone. Sometimes logs me out automatically and does not open even when I have full internet connectivity.",
+      "issue": "App crashes, won't open, or freezes",
+      "owner": "Engineering",
+      "severity": 2,
+      "safety": false,
+      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e1d5e90a-62a1-4010-b8ad-a6f690d00586",
+      "draft": null,
+      "draftKind": null
+    },
+    {
+      "id": "a0134b5e-b276-4294-8bc7-1281eade9d46",
+      "date": "2026-12-07",
+      "stars": 1,
+      "version": "12.24.0",
+      "text": "After updating the app, I am unable to track my trip. The tracking feature was working fine before the update, but now it seems to have stopped working. Please look into this issue and provide a fix as soon as possible.",
+      "issue": "Live tracking or ETA",
+      "owner": "Engineering",
+      "severity": 2,
+      "safety": false,
+      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=a0134b5e-b276-4294-8bc7-1281eade9d46",
+      "draft": null,
+      "draftKind": null
+    },
+    {
+      "id": "2f3fb713-a743-43ce-8888-d9a69db9dad7",
+      "date": "2026-12-07",
+      "stars": 1,
+      "version": "12.24.0",
+      "text": "my cab is aligned, also received the message but cannot track the cab in The application. suggestions?",
+      "issue": "Live tracking or ETA",
+      "owner": "Engineering",
+      "severity": 2,
+      "safety": false,
+      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=2f3fb713-a743-43ce-8888-d9a69db9dad7",
+      "draft": null,
+      "draftKind": null
+    },
+    {
+      "id": "4cd6e7e0-faef-4af2-a15d-1289e74f682b",
+      "date": "2026-12-07",
+      "stars": 1,
+      "version": "12.24.0",
+      "text": "Not able to open the app",
+      "issue": "App crashes, won't open, or freezes",
+      "owner": "Engineering",
+      "severity": 2,
+      "safety": false,
+      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=4cd6e7e0-faef-4af2-a15d-1289e74f682b",
+      "draft": null,
+      "draftKind": null
     },
     {
       "id": "3b36b9fd-351a-45cd-bd43-b2bd73dc99d5",
@@ -1164,112 +1306,14 @@
       "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=24e5124e-0a01-4973-bba1-838cb9a99377",
       "draft": "We understand you're not receiving OTPs for login. Please email app@moveinsync.com with your registered mobile number and email ID so we can investigate this issue.",
       "draftKind": "llm"
-    },
-    {
-      "id": "feb14ac3-6533-4b2d-aaa6-b9f85d252be1",
-      "date": "2026-11-16",
-      "stars": 2,
-      "version": "12.22.0",
-      "text": "The cab icon is somewhere else and the actual location of the cab is somewhere else. How are we supposed to track our ride like this?",
-      "issue": "Live tracking or ETA",
-      "owner": "Engineering",
-      "severity": 2,
-      "safety": false,
-      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=feb14ac3-6533-4b2d-aaa6-b9f85d252be1",
-      "draft": "We understand the cab icon on the map is not matching the actual vehicle location. Please email app@moveinsync.com with your registered phone number, trip date, and route details so we can investigate this tracking discrepancy.",
-      "draftKind": "llm"
-    },
-    {
-      "id": "7cbdf1b6-39da-4b7e-8135-5d3340910b95",
-      "date": "2026-11-16",
-      "stars": 2,
-      "version": "12.21.0",
-      "text": "bookings done via app are lost. u realize this very late as there is no notification",
-      "issue": "Booking or scheduling a ride",
-      "owner": "Product",
-      "severity": 2,
-      "safety": false,
-      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7cbdf1b6-39da-4b7e-8135-5d3340910b95",
-      "draft": "We understand your concern about bookings disappearing and the lack of notifications. Please email app@moveinsync.com with your registered phone number, the date of the lost booking, and the route details so we can investigate.",
-      "draftKind": "llm"
-    },
-    {
-      "id": "7e21a38e-83ea-4fac-acff-44a1a99202f3",
-      "date": "2026-11-11",
-      "stars": 1,
-      "version": null,
-      "text": "I have keep uninstalling and reinstalling multiple times in past 2 weeks",
-      "issue": "App crashes, won't open, or freezes",
-      "owner": "Engineering",
-      "severity": 2,
-      "safety": false,
-      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=7e21a38e-83ea-4fac-acff-44a1a99202f3",
-      "draft": "We are sorry you are experiencing crashes. To investigate, please email app@moveinsync.com with your phone model and Android version.",
-      "draftKind": "llm"
-    },
-    {
-      "id": "36ab6042-df1b-4825-acfe-4d800e37aeeb",
-      "date": "2026-11-05",
-      "stars": 1,
-      "version": null,
-      "text": "worst corprate cab service app cab drivers marked you as no show without reaching to location and there help desk use less they only support them self",
-      "issue": "Boarding, check-in, QR or no-show marking",
-      "owner": "Product",
-      "severity": 2,
-      "safety": false,
-      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=36ab6042-df1b-4825-acfe-4d800e37aeeb",
-      "draft": "We understand your frustration with drivers marking you as a no-show prematurely. Please email app@moveinsync.com with your registered phone number, trip date, and route details so we can investigate this incident.",
-      "draftKind": "llm"
-    },
-    {
-      "id": "e5bff41c-cd45-456f-8bc2-70f7d758efb6",
-      "date": "2026-11-05",
-      "stars": 1,
-      "version": "12.21.0",
-      "text": "no proper tracking",
-      "issue": "Live tracking or ETA",
-      "owner": "Engineering",
-      "severity": 2,
-      "safety": false,
-      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=e5bff41c-cd45-456f-8bc2-70f7d758efb6",
-      "draft": "We're sorry you had trouble with live tracking. Please email app@moveinsync.com with your registered phone number, trip date, and route details so we can investigate.",
-      "draftKind": "llm"
-    },
-    {
-      "id": "260d13a9-0d99-4cdb-af13-3ee4953c0e33",
-      "date": "2026-11-04",
-      "stars": 1,
-      "version": "12.21.0",
-      "text": "tickets are being closed without my consent or agreement",
-      "issue": "Support unreachable or complaint ignored",
-      "owner": "Customer Implementation",
-      "severity": 2,
-      "safety": false,
-      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=260d13a9-0d99-4cdb-af13-3ee4953c0e33",
-      "draft": "We understand your tickets are being closed without your consent. Please email app@moveinsync.com with your registered phone number and the ticket IDs so we can investigate this issue.",
-      "draftKind": "llm"
-    },
-    {
-      "id": "af706b88-1f74-4254-ad3b-961aa5f914e5",
-      "date": "2026-11-03",
-      "stars": 1,
-      "version": null,
-      "text": "This app is worstly designed for office employees it will just show cab location, cab details and no of persons in cab. Main worst thing if we try to call cab driver the number won't connect. Additionally, the worst thing is we don't whether cab is started or went to office or crossed us or we missed cab. It will just show how far cab is away from us, it won't show whether cab moved a head or not. Short time your company got good customer base don't spoil it.",
-      "issue": "Live tracking or ETA",
-      "owner": "Engineering",
-      "severity": 2,
-      "safety": false,
-      "url": "https://play.google.com/store/apps/details?id=com.moveinsync.ets&reviewId=af706b88-1f74-4254-ad3b-961aa5f914e5",
-      "draft": "We understand you're having trouble connecting with drivers and seeing accurate cab movement or status. Please email app@moveinsync.com with your registered phone number, trip date, and route details so we can investigate this.",
-      "draftKind": "llm"
     }
   ],
   "tracking": [
     {
       "issue": "App crashes, won't open, or freezes",
       "owner": "Engineering",
-      "now": 28,
-      "before": 29,
+      "now": 30,
+      "before": 28,
       "successMetric": "Crash/launch-failure mentions in 1-2★ reviews back to the pre-release share within 2 releases; user-perceived crash rate below Play's bad-behaviour threshold."
     },
     {
@@ -1282,16 +1326,23 @@
     {
       "issue": "Login, OTP, or getting logged out",
       "owner": "Engineering",
-      "now": 13,
-      "before": 16,
+      "now": 12,
+      "before": 13,
       "successMetric": "OTP delivered-to-verified rate ≥ 97%; forced logouts per active user per month down 80%; login/OTP mentions in 1-2★ halved."
     },
     {
       "issue": "Support unreachable or complaint ignored",
       "owner": "Customer Implementation",
-      "now": 9,
+      "now": 10,
       "before": 9,
       "successMetric": "Helpdesk answer rate ≥ 90%; complaint status visible in-app for 100% of tickets."
+    },
+    {
+      "issue": "Live tracking or ETA",
+      "owner": "Engineering",
+      "now": 14,
+      "before": 13,
+      "successMetric": "Median ETA error at T-15 min under 4 minutes; tracking complaints in 1-2★ down 50%."
     },
     {
       "issue": "Confusing design or recent UI change",
@@ -1308,18 +1359,11 @@
       "successMetric": "Booking success rate per attempt; 'booked but told not booked' reports to zero; booking mentions in 1-2★ down 50%."
     },
     {
-      "issue": "Live tracking or ETA",
-      "owner": "Engineering",
-      "now": 13,
-      "before": 10,
-      "successMetric": "Median ETA error at T-15 min under 4 minutes; tracking complaints in 1-2★ down 50%."
-    },
-    {
-      "issue": "Safety concern",
-      "owner": "Safety",
-      "now": 3,
-      "before": 2,
-      "successMetric": "100% of safety reviews acknowledged within 24h and investigated."
+      "issue": "Boarding, check-in, QR or no-show marking",
+      "owner": "Product",
+      "now": 6,
+      "before": 5,
+      "successMetric": "Disputed no-shows per 1,000 trips down 70%."
     }
   ],
   "issuesDetailed": [
@@ -1328,22 +1372,22 @@
       "label": "App crashes, won't open, or freezes",
       "owner": "Engineering",
       "stage": "Launch / stability",
-      "primaryN90": 28,
-      "mentionsN90": 30,
-      "shareOfLowWithSignalPct": 20.1,
+      "primaryN90": 30,
+      "mentionsN90": 32,
+      "shareOfLowWithSignalPct": 21.4,
       "last30N": 5,
-      "last30Pct": 13.5,
-      "prior60N": 23,
-      "prior60Pct": 17.7,
+      "last30Pct": 12.8,
+      "prior60N": 25,
+      "prior60Pct": 19.4,
       "cause": "app",
-      "causeSharePct": 92.9,
-      "meanSeverity": 1.9,
+      "causeSharePct": 93.3,
+      "meanSeverity": 1.91,
       "meanConfidence": 0.97,
       "affectedVersions": "12.19.0 (10); 12.20.0 (5); 12.18.1 (4)",
-      "dateRange": "2026-09-15 to 2026-11-25",
-      "devices": "oneplus (1); pixel (1); vivo (1); android 17 (1)",
+      "dateRange": "2026-09-15 to 2026-12-09",
+      "devices": "iphone (1); oneplus (1); pixel (1); vivo (1)",
       "confidence": "high",
-      "priority": 27.5,
+      "priority": 29.6,
       "examples": [
         {
           "id": "94e458f1-8b57-4818-9897-6b2b74423779",
@@ -1383,19 +1427,19 @@
       "primaryN90": 18,
       "mentionsN90": 33,
       "shareOfLowWithSignalPct": 12.9,
-      "last30N": 1,
-      "last30Pct": 2.7,
-      "prior60N": 17,
-      "prior60Pct": 13.1,
+      "last30N": 4,
+      "last30Pct": 10.3,
+      "prior60N": 14,
+      "prior60Pct": 10.9,
       "cause": "ops",
       "causeSharePct": 88.9,
-      "meanSeverity": 1.61,
+      "meanSeverity": 1.64,
       "meanConfidence": 0.76,
-      "affectedVersions": "12.20.0 (9); 12.19.0 (5); 12.18.1 (4)",
-      "dateRange": "2026-09-08 to 2026-12-03",
+      "affectedVersions": "12.20.0 (9); 12.19.0 (5); 12.24.0 (3)",
+      "dateRange": "2026-09-15 to 2026-12-13",
       "devices": "",
       "confidence": "medium",
-      "priority": 20.5,
+      "priority": 20.9,
       "examples": [
         {
           "id": "f95dba5f-47c6-4857-9f49-afb6338e1ea8",
@@ -1432,22 +1476,22 @@
       "label": "Login, OTP, or getting logged out",
       "owner": "Engineering",
       "stage": "Login / OTP",
-      "primaryN90": 13,
+      "primaryN90": 12,
       "mentionsN90": 17,
-      "shareOfLowWithSignalPct": 9.4,
-      "last30N": 3,
-      "last30Pct": 8.1,
-      "prior60N": 10,
-      "prior60Pct": 7.7,
+      "shareOfLowWithSignalPct": 8.6,
+      "last30N": 4,
+      "last30Pct": 10.3,
+      "prior60N": 8,
+      "prior60Pct": 6.2,
       "cause": "app",
-      "causeSharePct": 92.3,
+      "causeSharePct": 91.7,
       "meanSeverity": 1.94,
-      "meanConfidence": 0.87,
-      "affectedVersions": "12.19.0 (3); 12.20.0 (2); 12.24.0 (1)",
-      "dateRange": "2026-09-09 to 2026-12-02",
-      "devices": "",
+      "meanConfidence": 0.86,
+      "affectedVersions": "12.24.0 (3); 12.19.0 (3); 12.20.0 (2)",
+      "dateRange": "2026-09-24 to 2026-12-09",
+      "devices": "iphone (1)",
       "confidence": "medium",
-      "priority": 14.5,
+      "priority": 14.1,
       "examples": [
         {
           "id": "9cc57ff9-b914-4cd2-b4c3-6bedb8993771",
@@ -1484,21 +1528,21 @@
       "label": "Support unreachable or complaint ignored",
       "owner": "Customer Implementation",
       "stage": "Support / escalation",
-      "primaryN90": 9,
+      "primaryN90": 10,
       "mentionsN90": 22,
-      "shareOfLowWithSignalPct": 6.5,
-      "last30N": 4,
-      "last30Pct": 10.8,
-      "prior60N": 5,
-      "prior60Pct": 3.8,
+      "shareOfLowWithSignalPct": 7.1,
+      "last30N": 3,
+      "last30Pct": 7.7,
+      "prior60N": 7,
+      "prior60Pct": 5.4,
       "cause": "ops",
-      "causeSharePct": 55.6,
-      "meanSeverity": 1.64,
-      "meanConfidence": 0.79,
+      "causeSharePct": 60,
+      "meanSeverity": 1.59,
+      "meanConfidence": 0.77,
       "affectedVersions": "12.19.0 (5); 12.20.0 (4); 12.22.0 (2)",
-      "dateRange": "2026-09-11 to 2026-12-01",
+      "dateRange": "2026-09-15 to 2026-12-08",
       "devices": "",
-      "confidence": "low",
+      "confidence": "medium",
       "priority": 12.7,
       "examples": [
         {
@@ -1532,15 +1576,67 @@
       }
     },
     {
+      "issue": "tracking_eta",
+      "label": "Live tracking or ETA",
+      "owner": "Engineering",
+      "stage": "Live tracking / ETA",
+      "primaryN90": 14,
+      "mentionsN90": 20,
+      "shareOfLowWithSignalPct": 10,
+      "last30N": 7,
+      "last30Pct": 17.9,
+      "prior60N": 7,
+      "prior60Pct": 5.4,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1.45,
+      "meanConfidence": 0.86,
+      "affectedVersions": "12.19.0 (6); 12.22.0 (3); 12.24.0 (2)",
+      "dateRange": "2026-09-15 to 2026-12-07",
+      "devices": "",
+      "confidence": "medium",
+      "priority": 12.3,
+      "examples": [
+        {
+          "id": "a0134b5e-b276-4294-8bc7-1281eade9d46",
+          "date": "2026-12-07",
+          "version": "12.24.0",
+          "stars": 1,
+          "text": "After updating the app, I am unable to track my trip. The tracking feature was working fine before the update, but now it seems to have stopped working. Please look into this issue and provide a fix as soon as possible."
+        },
+        {
+          "id": "f7ae1a95-7a1f-4e35-925f-7ff1a99f6922",
+          "date": "2026-10-16",
+          "version": "12.19.0",
+          "stars": 1,
+          "text": "Worst app ever to commute, the location of cabs are not updated correctly most of the time, and gets updated at the very last moment, making it very hard to track. Also, the helpline/customer service related to it just totally disaster - I would personally have given them a negative rating if possible, never supportive, just long ongoing unsatisfactory calls and overall making a very bad travel experience."
+        },
+        {
+          "id": "af706b88-1f74-4254-ad3b-961aa5f914e5",
+          "date": "2026-11-03",
+          "version": null,
+          "stars": 1,
+          "text": "This app is worstly designed for office employees it will just show cab location, cab details and no of persons in cab. Main worst thing if we try to call cab driver the number won't connect. Additionally, the worst thing is we don't whether cab is started or went to office or crossed us or we missed cab. It will just show how far cab is away from us, it won't show whether cab moved a head or not. Short time your company got good customer base don't spoil it."
+        }
+      ],
+      "playbook": {
+        "stage": "Live tracking / ETA",
+        "app_side_fix": "Show ETA as a window, notify only on material changes (>5 min) with a reason, and make live tracking available well before pickup.",
+        "first_diagnostic_check": "GPS update frequency from driver devices; ETA error at T-15 min; how long before pickup tracking becomes visible on the current version.",
+        "missing_data": "Driver-app GPS ping rates; ETA prediction vs actual arrival.",
+        "success_metric": "Median ETA error at T-15 min under 4 minutes; tracking complaints in 1-2★ down 50%."
+      }
+    },
+    {
       "issue": "ui_confusing",
       "label": "Confusing design or recent UI change",
       "owner": "Product",
       "stage": "Usability / redesign",
       "primaryN90": 13,
       "mentionsN90": 21,
-      "shareOfLowWithSignalPct": 9.4,
+      "shareOfLowWithSignalPct": 9.3,
       "last30N": 2,
-      "last30Pct": 5.4,
+      "last30Pct": 5.1,
       "prior60N": 11,
       "prior60Pct": 8.5,
       "cause": "app",
@@ -1589,21 +1685,21 @@
       "owner": "Product",
       "stage": "Booking",
       "primaryN90": 8,
-      "mentionsN90": 16,
-      "shareOfLowWithSignalPct": 5.8,
+      "mentionsN90": 15,
+      "shareOfLowWithSignalPct": 5.7,
       "last30N": 3,
-      "last30Pct": 8.1,
+      "last30Pct": 7.7,
       "prior60N": 5,
-      "prior60Pct": 3.8,
+      "prior60Pct": 3.9,
       "cause": "app",
       "causeSharePct": 87.5,
-      "meanSeverity": 1.94,
+      "meanSeverity": 2,
       "meanConfidence": 0.78,
       "affectedVersions": "12.20.0 (6); 12.19.0 (4); 12.24.0 (2)",
-      "dateRange": "2026-09-10 to 2026-12-02",
+      "dateRange": "2026-09-17 to 2026-12-02",
       "devices": "",
       "confidence": "low",
-      "priority": 11.6,
+      "priority": 11.5,
       "examples": [
         {
           "id": "d980e749-b3df-4f90-ba1a-0987168cfe13",
@@ -1636,55 +1732,55 @@
       }
     },
     {
-      "issue": "tracking_eta",
-      "label": "Live tracking or ETA",
-      "owner": "Engineering",
-      "stage": "Live tracking / ETA",
-      "primaryN90": 13,
-      "mentionsN90": 19,
-      "shareOfLowWithSignalPct": 9.4,
-      "last30N": 5,
-      "last30Pct": 13.5,
-      "prior60N": 8,
-      "prior60Pct": 6.2,
+      "issue": "boarding_checkin",
+      "label": "Boarding, check-in, QR or no-show marking",
+      "owner": "Product",
+      "stage": "Boarding / check-in",
+      "primaryN90": 6,
+      "mentionsN90": 13,
+      "shareOfLowWithSignalPct": 4.3,
+      "last30N": 3,
+      "last30Pct": 7.7,
+      "prior60N": 3,
+      "prior60Pct": 2.3,
       "cause": "app",
-      "causeSharePct": 100,
-      "meanSeverity": 1.37,
-      "meanConfidence": 0.85,
-      "affectedVersions": "12.19.0 (6); 12.22.0 (3); 12.21.0 (2)",
-      "dateRange": "2026-09-08 to 2026-12-01",
+      "causeSharePct": 83.3,
+      "meanSeverity": 1.77,
+      "meanConfidence": 0.64,
+      "affectedVersions": "12.23.0 (2); 12.20.0 (2); 12.24.0 (1)",
+      "dateRange": "2026-09-17 to 2026-12-10",
       "devices": "",
-      "confidence": "medium",
-      "priority": 11,
+      "confidence": "low",
+      "priority": 8.4,
       "examples": [
         {
-          "id": "f7ae1a95-7a1f-4e35-925f-7ff1a99f6922",
-          "date": "2026-10-16",
-          "version": "12.19.0",
+          "id": "e12ed49a-d376-4cf2-9cfd-45cae0162feb",
+          "date": "2026-09-30",
+          "version": "12.11.2",
           "stars": 1,
-          "text": "Worst app ever to commute, the location of cabs are not updated correctly most of the time, and gets updated at the very last moment, making it very hard to track. Also, the helpline/customer service related to it just totally disaster - I would personally have given them a negative rating if possible, never supportive, just long ongoing unsatisfactory calls and overall making a very bad travel experience."
+          "text": "This app is going from bad to horrible. The seat buckle verification is absolutely horrendous and the OTP keeps disappearing behind the seat belt check. To top it all, ads are being introduced. Why is there not some cache wherein a user has their ride details stored? instead it needs a network call every time you open the app which is annoying when you're underground without much internet"
         },
         {
-          "id": "af706b88-1f74-4254-ad3b-961aa5f914e5",
-          "date": "2026-11-03",
+          "id": "36ab6042-df1b-4825-acfe-4d800e37aeeb",
+          "date": "2026-11-05",
           "version": null,
           "stars": 1,
-          "text": "This app is worstly designed for office employees it will just show cab location, cab details and no of persons in cab. Main worst thing if we try to call cab driver the number won't connect. Additionally, the worst thing is we don't whether cab is started or went to office or crossed us or we missed cab. It will just show how far cab is away from us, it won't show whether cab moved a head or not. Short time your company got good customer base don't spoil it."
+          "text": "worst corprate cab service app cab drivers marked you as no show without reaching to location and there help desk use less they only support them self"
         },
         {
-          "id": "2ce14584-824f-4d19-a7ce-95a17656fc8f",
-          "date": "2026-10-08",
-          "version": "12.19.0",
+          "id": "e436fde1-3b4a-4a50-9aec-dec74d94950d",
+          "date": "2026-12-01",
+          "version": "12.23.0",
           "stars": 1,
-          "text": "ETA calculator very bad. not sure on what basis its done. google maps always shows 3x the time shown in moveinsync app. tnis app just acts as a booking tool and no use of showing car location and eta."
+          "text": "worst app ever Always have issues Map won't sync Most of the time errors out Automated messages never sync when boarding and deboarding"
         }
       ],
       "playbook": {
-        "stage": "Live tracking / ETA",
-        "app_side_fix": "Show ETA as a window, notify only on material changes (>5 min) with a reason, and make live tracking available well before pickup.",
-        "first_diagnostic_check": "GPS update frequency from driver devices; ETA error at T-15 min; how long before pickup tracking becomes visible on the current version.",
-        "missing_data": "Driver-app GPS ping rates; ETA prediction vs actual arrival.",
-        "success_metric": "Median ETA error at T-15 min under 4 minutes; tracking complaints in 1-2★ down 50%."
+        "stage": "Boarding / check-in",
+        "app_side_fix": "Notify 'cab arrived' and ask the employee to confirm before any no-show is recorded; let QR/OTP boarding work when GPS accuracy is low.",
+        "first_diagnostic_check": "No-show markings that were later disputed or followed by a complaint; boarding failures by GPS accuracy bucket.",
+        "missing_data": "No-show events with arrival timestamps and driver-call logs; QR scan failures.",
+        "success_metric": "Disputed no-shows per 1,000 trips down 70%."
       }
     },
     {
@@ -1694,17 +1790,17 @@
       "stage": "Safety",
       "primaryN90": 3,
       "mentionsN90": 10,
-      "shareOfLowWithSignalPct": 2.2,
-      "last30N": 3,
-      "last30Pct": 8.1,
-      "prior60N": 0,
-      "prior60Pct": 0,
+      "shareOfLowWithSignalPct": 2.1,
+      "last30N": 1,
+      "last30Pct": 2.6,
+      "prior60N": 2,
+      "prior60Pct": 1.6,
       "cause": "ops",
       "causeSharePct": 100,
       "meanSeverity": 2.4,
       "meanConfidence": 0.88,
       "affectedVersions": "12.21.0 (2); 12.24.0 (1); 12.22.0 (1)",
-      "dateRange": "2026-09-09 to 2026-12-03",
+      "dateRange": "2026-09-15 to 2026-12-11",
       "devices": "",
       "confidence": "low",
       "priority": 7.8,
@@ -1740,130 +1836,26 @@
       }
     },
     {
-      "issue": "boarding_checkin",
-      "label": "Boarding, check-in, QR or no-show marking",
-      "owner": "Product",
-      "stage": "Boarding / check-in",
-      "primaryN90": 5,
-      "mentionsN90": 12,
-      "shareOfLowWithSignalPct": 3.6,
-      "last30N": 3,
-      "last30Pct": 8.1,
-      "prior60N": 2,
-      "prior60Pct": 1.5,
-      "cause": "app",
-      "causeSharePct": 80,
-      "meanSeverity": 1.75,
-      "meanConfidence": 0.7,
-      "affectedVersions": "12.23.0 (2); 12.20.0 (2); 12.21.0 (1)",
-      "dateRange": "2026-09-17 to 2026-12-02",
-      "devices": "",
-      "confidence": "low",
-      "priority": 7.4,
-      "examples": [
-        {
-          "id": "e12ed49a-d376-4cf2-9cfd-45cae0162feb",
-          "date": "2026-09-30",
-          "version": "12.11.2",
-          "stars": 1,
-          "text": "This app is going from bad to horrible. The seat buckle verification is absolutely horrendous and the OTP keeps disappearing behind the seat belt check. To top it all, ads are being introduced. Why is there not some cache wherein a user has their ride details stored? instead it needs a network call every time you open the app which is annoying when you're underground without much internet"
-        },
-        {
-          "id": "36ab6042-df1b-4825-acfe-4d800e37aeeb",
-          "date": "2026-11-05",
-          "version": null,
-          "stars": 1,
-          "text": "worst corprate cab service app cab drivers marked you as no show without reaching to location and there help desk use less they only support them self"
-        },
-        {
-          "id": "e436fde1-3b4a-4a50-9aec-dec74d94950d",
-          "date": "2026-12-01",
-          "version": "12.23.0",
-          "stars": 1,
-          "text": "worst app ever Always have issues Map won't sync Most of the time errors out Automated messages never sync when boarding and deboarding"
-        }
-      ],
-      "playbook": {
-        "stage": "Boarding / check-in",
-        "app_side_fix": "Notify 'cab arrived' and ask the employee to confirm before any no-show is recorded; let QR/OTP boarding work when GPS accuracy is low.",
-        "first_diagnostic_check": "No-show markings that were later disputed or followed by a complaint; boarding failures by GPS accuracy bucket.",
-        "missing_data": "No-show events with arrival timestamps and driver-call logs; QR scan failures.",
-        "success_metric": "Disputed no-shows per 1,000 trips down 70%."
-      }
-    },
-    {
-      "issue": "notifications",
-      "label": "Notifications",
-      "owner": "Product",
-      "stage": "Notifications",
-      "primaryN90": 5,
-      "mentionsN90": 13,
-      "shareOfLowWithSignalPct": 3.6,
-      "last30N": 0,
-      "last30Pct": 0,
-      "prior60N": 5,
-      "prior60Pct": 3.8,
-      "cause": "app",
-      "causeSharePct": 100,
-      "meanSeverity": 1.62,
-      "meanConfidence": 0.99,
-      "affectedVersions": "12.18.1 (3); 12.21.0 (2); 12.19.0 (2)",
-      "dateRange": "2026-09-09 to 2026-12-03",
-      "devices": "",
-      "confidence": "low",
-      "priority": 7.3,
-      "examples": [
-        {
-          "id": "b1814d48-3e54-4903-a109-e09e05bc3145",
-          "date": "2026-09-09",
-          "version": null,
-          "stars": 2,
-          "text": "Too much pop up notification, which won't close easily. even you close the app and restart again it will show pop up notification nothing to display but no close option. frustrating experience. If someone needs to use SOS button, he/she can not use in timely manner due to useless notification pop ups"
-        },
-        {
-          "id": "0b1041ae-ce09-4947-b5f9-744e9014a639",
-          "date": "2026-09-17",
-          "version": "12.18.1",
-          "stars": 2,
-          "text": "you guys keep giving notifications to cancel the ride if not available for the same, but you don't even bother to remind the user regarding the default cancellation of logout trip if login trip is marked \"Noshow\", this is not fair at all"
-        },
-        {
-          "id": "43d90b3c-0443-4073-8647-6aee98c78bd4",
-          "date": "2026-10-24",
-          "version": "12.20.0",
-          "stars": 2,
-          "text": "still irritating push message of trip is not booked despite having valid trip booked. 06-10-2026 even after booked the trip it keep sends the push notification that trip is not booked. old: Bring monthly view ,not just day view..."
-        }
-      ],
-      "playbook": {
-        "stage": "Notifications",
-        "app_side_fix": "Rate-limit repeat alerts (one delay alert per material change), make notifications dismissible and grouped.",
-        "first_diagnostic_check": "Notifications sent per trip by type; repeat-alert counts per trip.",
-        "missing_data": "Notification send logs by type.",
-        "success_metric": "Notifications per trip down; notification complaints in reviews to near zero."
-      }
-    },
-    {
       "issue": "routing_pickup_time",
       "label": "Routing, ride length, or pickup time",
       "owner": "Product",
       "stage": "Routing / pickup time",
-      "primaryN90": 7,
+      "primaryN90": 5,
       "mentionsN90": 12,
-      "shareOfLowWithSignalPct": 5,
-      "last30N": 1,
-      "last30Pct": 2.7,
-      "prior60N": 6,
-      "prior60Pct": 4.6,
+      "shareOfLowWithSignalPct": 3.6,
+      "last30N": 0,
+      "last30Pct": 0,
+      "prior60N": 5,
+      "prior60Pct": 3.9,
       "cause": "ops",
-      "causeSharePct": 57.1,
-      "meanSeverity": 1.33,
-      "meanConfidence": 0.97,
-      "affectedVersions": "12.19.0 (4); 12.20.0 (2); 12.21.0 (1)",
-      "dateRange": "2026-09-07 to 2026-11-12",
+      "causeSharePct": 80,
+      "meanSeverity": 1.5,
+      "meanConfidence": 0.99,
+      "affectedVersions": "12.19.0 (4); 12.24.0 (2); 12.20.0 (2)",
+      "dateRange": "2026-09-15 to 2026-12-13",
       "devices": "",
       "confidence": "low",
-      "priority": 6.3,
+      "priority": 6.4,
       "examples": [
         {
           "id": "1239e342-ffd6-4a27-b815-54f7f3711b06",
@@ -1896,6 +1888,58 @@
       }
     },
     {
+      "issue": "notifications",
+      "label": "Notifications",
+      "owner": "Product",
+      "stage": "Notifications",
+      "primaryN90": 4,
+      "mentionsN90": 12,
+      "shareOfLowWithSignalPct": 2.9,
+      "last30N": 0,
+      "last30Pct": 0,
+      "prior60N": 4,
+      "prior60Pct": 3.1,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1.5,
+      "meanConfidence": 0.98,
+      "affectedVersions": "12.18.1 (3); 12.21.0 (2); 12.19.0 (2)",
+      "dateRange": "2026-09-16 to 2026-12-03",
+      "devices": "",
+      "confidence": "low",
+      "priority": 6,
+      "examples": [
+        {
+          "id": "0b1041ae-ce09-4947-b5f9-744e9014a639",
+          "date": "2026-09-17",
+          "version": "12.18.1",
+          "stars": 2,
+          "text": "you guys keep giving notifications to cancel the ride if not available for the same, but you don't even bother to remind the user regarding the default cancellation of logout trip if login trip is marked \"Noshow\", this is not fair at all"
+        },
+        {
+          "id": "43d90b3c-0443-4073-8647-6aee98c78bd4",
+          "date": "2026-10-24",
+          "version": "12.20.0",
+          "stars": 2,
+          "text": "still irritating push message of trip is not booked despite having valid trip booked. 06-10-2026 even after booked the trip it keep sends the push notification that trip is not booked. old: Bring monthly view ,not just day view..."
+        },
+        {
+          "id": "dba61dc5-b7e3-482a-a596-5be145a9e1e4",
+          "date": "2026-09-16",
+          "version": "12.18.1",
+          "stars": 1,
+          "text": "I keep getting pop-ups regarding cab delay notification. one notification would be sufficient but I keep getting pop-ups every few minutes."
+        }
+      ],
+      "playbook": {
+        "stage": "Notifications",
+        "app_side_fix": "Rate-limit repeat alerts (one delay alert per material change), make notifications dismissible and grouped.",
+        "first_diagnostic_check": "Notifications sent per trip by type; repeat-alert counts per trip.",
+        "missing_data": "Notification send logs by type.",
+        "success_metric": "Notifications per trip down; notification complaints in reviews to near zero."
+      }
+    },
+    {
       "issue": "performance_slow",
       "label": "Slow, laggy, battery or data drain",
       "owner": "Engineering",
@@ -1904,7 +1948,7 @@
       "mentionsN90": 4,
       "shareOfLowWithSignalPct": 2.9,
       "last30N": 1,
-      "last30Pct": 2.7,
+      "last30Pct": 2.6,
       "prior60N": 3,
       "prior60Pct": 2.3,
       "cause": "app",
@@ -1945,6 +1989,36 @@
         "first_diagnostic_check": "Cold-start time and slow-frame rate by device tier (Android vitals).",
         "missing_data": "Startup traces; network calls on app open.",
         "success_metric": "Cold start under 2s on mid-tier devices; 'slow' mentions halved."
+      }
+    },
+    {
+      "issue": "profile_settings",
+      "label": "Profile, address or settings",
+      "owner": "Product",
+      "stage": "Profile / settings",
+      "primaryN90": 1,
+      "mentionsN90": 1,
+      "shareOfLowWithSignalPct": 0.7,
+      "last30N": 1,
+      "last30Pct": 2.6,
+      "prior60N": 0,
+      "prior60Pct": 0,
+      "cause": "app",
+      "causeSharePct": 100,
+      "meanSeverity": 1,
+      "meanConfidence": 1,
+      "affectedVersions": "12.24.0 (1)",
+      "dateRange": "2026-12-11 to 2026-12-11",
+      "devices": "",
+      "confidence": "low",
+      "priority": 0.5,
+      "examples": [],
+      "playbook": {
+        "stage": "Profile / settings",
+        "app_side_fix": "Self-serve address and pickup-point change request with approval status.",
+        "first_diagnostic_check": "Address-change requests and turnaround per client.",
+        "missing_data": "Profile change requests log.",
+        "success_metric": "Address-change turnaround under 48h."
       }
     }
   ]
